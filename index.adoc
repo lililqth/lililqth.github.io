@@ -1,0 +1,69 @@
+:title: Ji Qi's Webpage
+:description: Ji Qi's personal academic homepage.
+:docinfo: shared
+:webfonts!:
+:source-highlighter!:
+:nofooter:
+:sectanchors:
+:sectids!:
+
+image:prof_pic.jpg[Ji Qi,width=132,role="related right"]
+
+== Ji Qi (齐冀)
+
+https://www.is.cas.cn/[Institute of Software] +
+https://www.cas.cn/[Chinese Academy of Sciences]
+
+Email (work): mailto:qiji@iscas.ac.cn[qiji@iscas.ac.cn]
+
+---
+
+I am an Associate Professor at the Institute of Software, Chinese Academy of Sciences (中国科学院软件研究所).
+
+== Research
+
+I am broadly interested in designing secure and high-performance computer systems, including operating systems, distributed systems, and network systems. Recently, I have been focusing on operating-system support for heterogeneous multi-processor architectures.
+
+== Biography
+
+I received my Ph.D. in Computer Science from The University of Hong Kong, advised by https://i.cs.hku.hk/~heming/[Prof. Heming Cui], where I created secure and high-performance distributed systems such as in-datacenter permissioned blockchains.
+
+Before that, I received my master's degree from Tsinghua University, where I worked with Prof. Kueiming Lo on formal modeling and analysis of network protocols. I received my bachelor's degree from Beijing Institute of Technology.
+
+== Recent Selected Publications
+
+* *EuroSys '27* +
+_GTSparse: A Geometric-Template-Driven Sparse Convolution Runtime for GPUs_ +
+Xiuxian Guan, Zongyuan Zhang, *Ji Qi*, Heming Cui. *Corresponding Author*
+
+* *AAAI '27* +
+_Burning the Candle at Both Ends: Contention-Adaptive Local Heterogeneous LLM Inference under Co-running Applications_ +
+Jiahao Xu, Zongyuan Zhang, *Ji Qi*, Tianyang Duan, Yuke Si, Jiageng Yu, Yanjun Wu. *Corresponding Author*
+
+* *ICDE '26* +
+_Geco: A Confidentiality-Preserving and High-Performance Permissioned Blockchain Framework for General Smart Contracts_ +
+Songxiao Guo, Rongxin Guan, *Ji Qi*, Zongyuan Zhang, Tianyang Duan, Sen Wang, Yanjun Wu, Heming Cui. *Corresponding Author*
+
+* *EuroSys '26* +
+_Chimera: Transparent and High-Performance ISAX Heterogeneous Computing via Binary Rewriting_ +
+Jiatai He, Qinglin Pan, Ruilin Zhao, *Ji Qi*, Kaiwen Liang, Jiahao Xu, Zhiyuan Li, Yuexiang Wang, Jiageng Yu, Yanjun Wu. *Corresponding Author*
+
+* *TPDS '25* +
+_Chorus: Robust Multitasking Local Client-Server Collaborative Inference with Wi-Fi 6 for AIoT Against Stochastic Congestion Delay_ +
+Yuzhe Luo, *Ji Qi*, Ling Li, Ruizhi Chen, Xiaoyu Wu, Limin Cheng, Chen Zhao. *Corresponding Author*
+
+* *TKDE '25* +
+_ECStore: Achieving Efficient and Compressible Indexing on Outsourced Encrypted Databases_ +
+Tianxiang Shen, *Ji Qi*, Ning Jia, Haoze Song, Xiapu Luo, Sen Wang, Heming Cui. *Corresponding Author*
+
+* *SIGMETRICS '25, Best Student Paper (1st in China)* +
+_Beaver: A High-Performance and Crash-Consistent File System Cache via PM-DRAM Collaborative Memory Tiering_ +
+Qinglin Pan, *Ji Qi*, Jiatai He, Heng Zhang, Jiageng Yu, Yanjun Wu. *Corresponding Author*
+
+* *TCAD '24* +
+_D-Linker: Debloating Shared Libraries by Relinking From Object Files_ +
+Jiatai He, Pengpeng Hou, Jiageng Yu, *Ji Qi*, Ying Sun, Lijuan Li, Ruilin Zhao, Yanjun Wu. *Corresponding Author*
+
+* *SIGMOD '24* +
+_Hyper: Achieving High-Performance and Memory-Efficient Learned Index via Hybrid Construction_ +
+Shunkang Zhang, *Ji Qi*, Xin Yao, Andre Brinkmann. *Co-first author, equal contribution*
